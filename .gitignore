@@ -9,3 +9,7 @@ artifacts/
 .DS_Store
 Thumbs.db
 catboost_info/
+
+# Keep original presentations and PowerPoint lock files local.
+/presentations/*.pptx
+!/presentations/Software-Defect-Prediction-masked.pptx
